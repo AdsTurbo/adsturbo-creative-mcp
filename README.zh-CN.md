@@ -1,5 +1,7 @@
 # AdsTurbo Creative MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-adsturbo-adsturbo-creative-mcp-632950db/badge.svg)](https://www.tensorblock.co/mcp/servers/github-adsturbo-adsturbo-creative-mcp-632950db)
+
 [![GitHub release](https://img.shields.io/github/v/release/AdsTurbo/adsturbo-creative-mcp?display_name=tag)](https://github.com/AdsTurbo/adsturbo-creative-mcp/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Node.js >=20](https://img.shields.io/badge/node-%3E%3D20-339933)
